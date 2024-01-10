@@ -1,0 +1,1 @@
+Aplicação de Uma Pokedex ultizando a ferramenta ELECTRON.
